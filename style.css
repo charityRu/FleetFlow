@@ -1,0 +1,83 @@
+body { margin:0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background:#111; color:#fff; }
+
+/* Hide utility class */
+.hidden { display: none !important; }
+
+/* Landing Page */
+.landing { 
+  min-height:100vh; 
+  display:flex; 
+  flex-direction:column; 
+  align-items:center; 
+  justify-content:center; 
+  background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('assets/truck.jpg');
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: scroll;
+  text-align:center; 
+}
+.landing:not(.hidden) { display: flex !important; }
+.landing h1 { font-size: 72px; font-weight: 700; color:#28a745; margin:0; letter-spacing: -1px; }
+.landing p { font-size: 24px; margin:20px 0; font-weight: 300; letter-spacing: 0.5px; color: #e0e0e0; }
+
+/* Buttons */
+.btn { background:#28a745; color:#fff; padding:16px 40px; border:none; cursor:pointer; margin-top:30px; font-size:16px; font-weight: 600; border-radius:8px; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(40,167,69,0.3); }
+.btn:hover { background:#1f8449; transform: translateY(-2px); box-shadow: 0 6px 20px rgba(40,167,69,0.4); }
+.btn-small { padding:8px 15px; font-size:14px; margin-top:0; margin-left:10px; }
+.btn:hover { background:#218838; }
+
+/* Dashboard Header */
+.header-nav { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
+.header-nav h1 { margin:0; flex:1; }
+
+/* Dashboard */
+.dashboard { display:none; padding:20px; overflow:auto; }
+.dashboard:not(.hidden) { display: block !important; }
+
+/* Cards */
+.cards { display:flex; flex-wrap:wrap; gap:15px; margin-bottom:20px; }
+.card { background:#1b1b1b; padding:15px; border-radius:8px; flex:1; min-width:150px; text-align:center; }
+.card h2 { margin:0; }
+
+/* Table */
+table { width:100%; border-collapse:collapse; margin-top:20px; }
+th, td { border:1px solid #444; padding:10px; text-align:left; }
+th { background:#222; }
+td { background:#1b1b1b; }
+.badge { padding:3px 8px; border-radius:4px; font-size:12px; }
+.active { background:#28a745; color:#fff; }
+.due { background:#ffc107; color:#000; }
+.overdue { background:#dc3545; color:#fff; }
+
+/* Form */
+.form-container { max-width: 560px; width: 100%; margin: 0 auto; }
+input, select { padding:10px; margin:5px 0; width:100%; border-radius:6px; border:1px solid #333; background:#111; color:#fff; }
+.form-group { margin-bottom:10px; }
+
+/* Footer */
+.footer { text-align:center; padding:10px; margin-top:20px; color:#b0b0b0; font-size:14px; font-weight: 500; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .landing { padding: 40px 20px; }
+  .landing h1 { font-size: 48px; }
+  .landing p { font-size: 18px; margin: 16px 0; }
+  .btn { width: 100%; padding: 14px 20px; }
+  .btn-small { width: auto; margin-left: 0; margin-top: 15px; }
+  .header-nav { flex-direction: column; align-items: flex-start; gap: 15px; }
+  .dashboard { padding: 15px; }
+  .cards { flex-direction: column; }
+  .card { min-width: auto; }
+  table { display: block; overflow-x: auto; }
+  th, td { white-space: nowrap; }
+}
+
+@media (max-width: 480px) {
+  .landing h1 { font-size: 38px; }
+  .landing p { font-size: 16px; }
+  .btn { padding: 14px 18px; }
+  .header-nav h1 { font-size: 24px; }
+}
+
+

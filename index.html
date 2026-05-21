@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FleetFlow Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Landing Page -->
+<div class="landing" id="landing">
+  <h1>FleetFlow</h1>
+  <p>Fleet Compliance & Tracking System</p>
+  <button class="btn" onclick="showDashboard()">Launch System</button>
+  <div class="footer">Powered by CR Tech Solutions</div>
+</div>
+
+<!-- Dashboard -->
+<div class="dashboard hidden" id="dashboard">
+  <div class="header-nav">
+    <h1>FleetFlow Dashboard</h1>
+    <button class="btn btn-small" onclick="showLanding()">← Home</button>
+  </div>
+
+  <!-- Cards -->
+  <div class="cards">
+    <div class="card">Total Vehicles<h2 id="totalVehicles">0</h2></div>
+    <div class="card">Due Soon<h2 id="dueSoon">0</h2></div>
+    <div class="card">Overdue<h2 id="overdue">0</h2></div>
+    <div class="card">Monthly Cost<h2 id="monthlyCost">R0</h2></div>
+  </div>
+
+  <!-- Table -->
+  <h3>All Vehicles</h3>
+  <table id="vehicleTable">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Vehicle Name</th>
+        <th>Reg Number</th>
+        <th>Expiry Date</th>
+        <th>Status</th>
+        <th>Cost (R)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Vehicle rows go here -->
+    </tbody>
+  </table>
+
+  <!-- Add Vehicle Form -->
+  <h3>Add New Vehicle</h3>
+  <div class="form-container">
+    <div class="form-group">
+      <input type="text" id="vehicleName" placeholder="Vehicle Name">
+    </div>
+    <div class="form-group">
+      <input type="text" id="regNumber" placeholder="Registration Number">
+    </div>
+    <div class="form-group">
+      <input type="date" id="expiryDate">
+    </div>
+    <div class="form-group">
+      <input type="number" id="cost" placeholder="Cost (R)">
+    </div>
+    <button class="btn" onclick="addVehicle()">Add Vehicle</button>
+  </div>
+
+  <!-- Report Button -->
+  <div class="form-container">
+    <button class="btn" onclick="sendReport()">Send Expiry Report</button>
+  </div>
+
+  <div class="footer">Powered by CR Tech Solutions</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
